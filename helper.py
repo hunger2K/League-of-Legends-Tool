@@ -1,6 +1,9 @@
 import requests
 import os
 
+#https://developer.riotgames.com/
+
+
 #GET ACCOUNT V1 option 3
 def get_account_puuid(gameName: str, tagLine: str) -> str:
     """
